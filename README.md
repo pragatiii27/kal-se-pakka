@@ -3,6 +3,8 @@
 > **A College Mini-Project in Data Structures & Algorithms (DSA)**  
 > An intelligent productivity dashboard designed to help college students combat academic procrastination through algorithmic task scheduling, priority scoring, and accountability tracking.
 
+**Live demo:** https://kal-se-pakka-ashen.vercel.app — click **Instant Demo Access**, no account needed.
+
 <p align="center"><img src="docs/screenshots/dashboard.jpg" width="100%" alt="Kal Se Pakka dashboard with the next recommended task from the max heap"/></p>
 
 ## 📸 Screenshots
