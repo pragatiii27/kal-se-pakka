@@ -3,6 +3,20 @@
 > **A College Mini-Project in Data Structures & Algorithms (DSA)**  
 > An intelligent productivity dashboard designed to help college students combat academic procrastination through algorithmic task scheduling, priority scoring, and accountability tracking.
 
+<p align="center"><img src="docs/screenshots/dashboard.jpg" width="100%" alt="Kal Se Pakka dashboard with the next recommended task from the max heap"/></p>
+
+## 📸 Screenshots
+
+| Landing page | My tasks |
+|---|---|
+| <img src="docs/screenshots/landing.jpg" alt="Landing page"/> | <img src="docs/screenshots/tasks.jpg" alt="Task cards with priority scores"/> |
+| **Add task (live priority preview)** | **Productivity analytics** |
+| <img src="docs/screenshots/add.jpg" alt="Add task form with live heap priority score"/> | <img src="docs/screenshots/productivity.jpg" alt="Procrastination score and charts"/> |
+| **Task history & postponement log** | |
+| <img src="docs/screenshots/history.jpg" alt="Task history and postponement log"/> | |
+
+<sub>Taken in Instant Demo mode, which needs no sign-up.</sub>
+
 ---
 
 ## 📌 1. Project Overview
