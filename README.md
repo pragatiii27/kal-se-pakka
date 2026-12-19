@@ -33,7 +33,7 @@ College students frequently handle overlapping deadlines across coursework, prog
 
 ---
 
-## ⚙️ 4. Planned Features
+## ⚙️ 4. Features
 
 | Feature Module | Description |
 | :--- | :--- |
@@ -122,7 +122,7 @@ This project focuses on applying core Data Structures and Algorithms to real-wor
 - [x] **Productivity Statistics & Procrastination Score (Part 4):** Real metrics (Totals, Pending, Completed, Overdue, Postponed, % Complete, and 0–100 Bounded Procrastination Score).
 - [x] **Interactive Recharts Visualization (Part 4):** Completed vs Pending Pie, Tasks by Category Bar, 7-Day Weekly Throughput Bar, and Cumulative Completion Trend Area charts with empty states.
 - [x] **Contextual Humorous Messages (Part 4):** Intelligent, condition-based student humor messages reflecting actual application states.
-- [x] **Automated DSA & Analytics Test Suite (`testDSA.js`):** 91/91 automated test cases passed (`node src/dsa/testDSA.js`).
+- [x] **Automated DSA & Analytics Test Suite (`testDSA.js`):** 91 automated test cases (`node src/dsa/testDSA.js`).
 - [ ] **Greedy Interval Scheduling:** Time-slot allocation for study blocks *(Part 5)*.
 
 ---
@@ -137,9 +137,10 @@ Follow these steps to run the application locally on your computer:
 
 ### Steps
 
-1. **Clone or Navigate to the Project Directory:**
+1. **Clone the repository:**
    ```bash
-   cd KalSePakka
+   git clone https://github.com/pragatiii27/kal-se-pakka.git
+   cd kal-se-pakka
    ```
 
 2. **Install Dependencies:**
