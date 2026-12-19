@@ -376,7 +376,7 @@ const AddTaskView = () => {
               <div className="relative w-full sm:w-44">
                 <input
                   type="number"
-                  step="0.5"
+                  step="0.25"
                   min="0.25"
                   max="40"
                   value={formData.duration}

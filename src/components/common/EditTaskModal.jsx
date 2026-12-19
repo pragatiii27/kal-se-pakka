@@ -247,7 +247,7 @@ const EditTaskModal = () => {
               </label>
               <input
                 type="number"
-                step="0.5"
+                step="0.25"
                 min="0.25"
                 max="40"
                 value={formData.duration}
